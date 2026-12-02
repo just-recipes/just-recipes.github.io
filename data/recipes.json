@@ -35,6 +35,13 @@
             "prepTime": "PT20M",
             "cookTime": "PT45M",
             "yield": "4 servings"
+        },
+        {
+            "slug": "candy-cane-cookies",
+            "title": "Candy Cane Cookies",
+            "prepTime": "PT10M",
+            "cookTime": "PT11M",
+            "yield": "24 cookies"
         }
     ]
 }

@@ -7,6 +7,9 @@
     "title": {
       "type": "string"
     },
+    "credit": {
+      "type": "string"
+    },
     "prepTime": {
       "type": "string",
       "format": "duration"

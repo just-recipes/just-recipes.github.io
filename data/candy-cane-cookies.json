@@ -1,0 +1,97 @@
+{
+    "$schema": "../schemas/recipe.schema.json",
+    "title": "Candy Cane Cookies",
+    "prepTime": "PT10M",
+    "cookTime": "PT11M",
+    "yield": "24 cookies",
+    "ovenTemperature": {
+        "value": 350,
+        "unit": "F"
+    },
+    "credit": "https://laurenslatest.com/candy-cane-crinkles/",
+    "ingredients": [
+        {
+            "amount": 0.25,
+            "unit": "cup",
+            "name": "candy cane",
+            "preparation": "crushed"
+        },
+        {
+            "amount": 0.5,
+            "unit": "cup",
+            "name": "butter",
+            "preparation": "softened"
+        },
+        {
+            "amount": 1,
+            "unit": "cup",
+            "name": "granulated sugar"
+        },
+        {
+            "amount": 0.5,
+            "unit": "tsp",
+            "name": "vanilla extract"
+        },
+        {
+            "amount": 1,
+            "name": "egg"
+        },
+        {
+            "amount": 0.25,
+            "unit": "tsp",
+            "name": "salt"
+        },
+        {
+            "amount": 0.25,
+            "unit": "tsp",
+            "name": "baking powder"
+        },
+        {
+            "amount": 0.125,
+            "unit": "tsp",
+            "name": "baking soda"
+        },
+        {
+            "amount": 1.5,
+            "unit": "cup",
+            "name": "flour"
+        },
+        {
+            "amount": 0.5,
+            "unit": "cup",
+            "name": "powdered sugar"
+        }
+    ],
+    "instructions": [
+        {
+            "stepNumber": 1,
+            "text": "Preheat oven to 350 degrees F. Line a baking sheet with parchment paper."
+        },
+        {
+            "stepNumber": 2,
+            "text": "Cream butter and sugar together until light and fluffy.  Whip in vanilla and egg."
+        },
+        {
+            "stepNumber": 3,
+            "text": "Stir all dry ingredients, excluding powdered sugar, together in a separate bowl.  Slowly add dry ingredients to wet ingredients and mix until combined."
+        },
+        {
+            "stepNumber": 4,
+            "text": "Stir in crushed candy canes."
+        },
+        {
+            "stepNumber": 5,
+            "text": "Pour powdered sugar into a small bowl.  Roll a heaping teaspoon of dough into a ball and roll in powdered sugar.  Place on prepared baking sheet and repeat with remaining dough."
+        },
+        {
+            "stepNumber": 6,
+            "duration": "PT11M",
+            "text": "Bake for 11 minutes or bottoms barely begin to brown and cookies look matte."
+        },
+        {
+            "stepNumber": 7,
+            "duration": "PT3M",
+            "text": "Allow cookies to cool on baking sheet for 3 minutes before transferring to a wire rack."
+        }
+    ]
+}
