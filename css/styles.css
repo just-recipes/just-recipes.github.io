@@ -1,27 +1,59 @@
 /* css/styles.css */
+:root {
+    color-scheme: light;
+    --bg-color: #fcfcfc;
+    --surface-color: #fff;
+    --text-color: #333;
+    --heading-color: #111;
+    --muted-color: #555;
+    --subtle-color: #666;
+    --border-color: #eaeaea;
+    --row-border-color: #f0f0f0;
+    --link-color: #0066cc;
+    --error-color: #cc0000;
+    --shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    --button-hover-bg: #f3f3f3;
+}
+
+[data-theme="dark"] {
+    color-scheme: dark;
+    --bg-color: #121212;
+    --surface-color: #1e1e1e;
+    --text-color: #e0e0e0;
+    --heading-color: #f5f5f5;
+    --muted-color: #b0b0b0;
+    --subtle-color: #999;
+    --border-color: #2e2e2e;
+    --row-border-color: #2a2a2a;
+    --link-color: #58a6ff;
+    --error-color: #ff6b6b;
+    --shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    --button-hover-bg: #2a2a2a;
+}
+
 body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.6;
-    color: #333;
+    color: var(--text-color);
     max-width: 800px;
     margin: 0 auto;
     padding: 2rem 1rem;
-    background-color: #fcfcfc;
+    background-color: var(--bg-color);
 }
 
 h1 {
     font-size: 2.2rem;
     margin-bottom: 1rem;
-    color: #111;
+    color: var(--heading-color);
 }
 
 section {
-    background: #fff;
-    border: 1px solid #eaeaea;
+    background: var(--surface-color);
+    border: 1px solid var(--border-color);
     border-radius: 8px;
     padding: 1.5rem;
     margin-bottom: 1.5rem;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    box-shadow: var(--shadow);
 }
 
 .metadata {
@@ -40,7 +72,7 @@ table {
 }
 
 tr {
-    border-bottom: 1px solid #f0f0f0;
+    border-bottom: 1px solid var(--row-border-color);
 }
 
 tr:last-child {
@@ -55,7 +87,7 @@ td {
 .ingredient-amount {
     width: 30%;
     font-weight: 500;
-    color: #555;
+    color: var(--muted-color);
     text-align: right;
     padding-right: 1.5rem;
 }
@@ -87,7 +119,7 @@ ul li {
 }
 
 a {
-    color: #0066cc;
+    color: var(--link-color);
     text-decoration: none;
 }
 
@@ -96,31 +128,56 @@ a:hover {
 }
 
 .recipe-yield {
-    color: #666;
+    color: var(--subtle-color);
     font-size: 0.95rem;
 }
 
 .loading, .error {
-    color: #666;
+    color: var(--subtle-color);
     font-style: italic;
 }
 
 .error {
-    color: #cc0000;
+    color: var(--error-color);
 }
 
-.nav-back {
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     margin-bottom: 1rem;
+}
+
+.top-bar--end {
+    justify-content: flex-end;
 }
 
 .nav-back a {
     display: inline-flex;
     align-items: center;
     font-weight: 500;
-    color: #555;
+    color: var(--muted-color);
 }
 
 .nav-back a:hover {
-    color: #0066cc;
+    color: var(--link-color);
     text-decoration: none;
+}
+
+.theme-toggle {
+    background: var(--surface-color);
+    color: var(--muted-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 0.35rem 0.75rem;
+    font: inherit;
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.4;
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    background: var(--button-hover-bg);
+    color: var(--text-color);
 }
