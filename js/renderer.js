@@ -71,6 +71,7 @@ export function renderRecipe(recipe) {
 function formatAmount(amount) {
     // Basic decimal to clean fraction conversion for standard baking quantities
     const fractions = {
+        0.125: '1/8',
         0.25: '1/4',
         0.33: '1/3',
         0.375: '3/8',
